@@ -13,15 +13,16 @@ pip install --upgrade setuptools wheel twine
 ```
 git clone git@github.com:nawi-hub/proteuslib.git
 cd proteuslib
-git checkout 0.1_rel  # Get onto the appropriate branch for the given release
-git clean -dfx  # If using an existing repo clone
-pip install .   # build and install idaes-pse in-place (no -e, or -r requirements.txt or setup.py)
-pip list   # confirm that idaes-pse and pyomo are the expected versions
+git checkout 0.1_rel           # Get onto the appropriate branch for the given release
+git clean -dfx                 # If using an existing repo clone
+pip install .                  # build and install proteuslib in-place (no -e, or -r requirements.txt or setup.py)
+pip list   
+pip show proteuslib idaes-pse  # confirm that proteuslib and idaes-pse are the expected versions
 ```
 
 ## Prep for PyPI build and push
 ```
-python setup.py sdist bdist_wheel  # create idaes-pse package
+python setup.py sdist bdist_wheel  # create proteuslib package
 # Remove old builds in ./dist/
 twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
 ```
