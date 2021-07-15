@@ -29,6 +29,6 @@ Creating a new Proteuslib release is broken down into a few (possibly repeating)
 
 9. **Update readthedocs** so that it builds the tags (the new release) that you want it to.  For final releases make sure that RTD's `stable` tag now points to the new final release.  The `latest` tag always should build from main.
 
-10. Follow the instructions on the [[Creating a PyPi Package|Creating-a-PyPi-Package-for-proteuslib]] page
+10. Follow the instructions on the [[Creating a PyPi Package|https://github.com/nawi-hub/proteuslib/wiki/Creating-a-PyPI-Package]] page
 
 11. Announce the release:
