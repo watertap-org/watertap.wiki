@@ -1,4 +1,4 @@
-# Proteuslib: Cutting a Release
+# WaterTAP: Cutting a Release
 
 We endeavor to follow [PEP 440](https://www.python.org/dev/peps/pep-0440/) for how we version our releases.
 
