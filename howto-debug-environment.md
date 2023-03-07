@@ -23,6 +23,8 @@ From the root of your local clone of the `watertap` repository, and after ensuri
 pip uninstall --yes watertap && pip install -r requirements-dev.txt
 ```
 
+**NOTE** The `pip uninstall` command only removes the connection between the local clone of the `watertap` repository and the Python package folder in the environment. It will **not** remove Python source files from the local repository clone. In other words, files in the working directory will be left as-is and you won't lose any committed or uncommitted progress by running the `pip uninstall` command.
+
 ### 2B: Uninstall and reinstall WaterTAP, IDAES, and Pyomo
 
 ```sh
