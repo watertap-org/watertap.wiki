@@ -27,6 +27,8 @@ pip install --editable ".[testing]"
 
 **NOTE** `pip install --editable ".[testing]"` is similar to the usual "developer mode" command `pip install -r requirements-dev.txt`, but will only install WaterTAP and the dependencies strictly required to run its test suite, as opposed to the full set of developer dependencies (e.g. Sphinx, pylint, ...). The reason for this is that we want to minimize possible conflicts between WaterTAP and IDAES since they'll be installed in the same environment.
 
+**NOTE** The `[abc]` syntax in `pip install` commands is used to specify one or more sets of optional dependencies. For more information, see e.g. [this reference](https://setuptools.pypa.io/en/latest/userguide/dependency_management.html#optional-dependencies).
+
 ### Step 3: Uninstall WaterTAP's upstream dependencies
 
 - This is to ensure that versions of the upstream dependencies (IDAES, Pyomo) that are compatible with the IDAES commits we want to test are installed, as opposed to the versions specified in the WaterTAP requirements
