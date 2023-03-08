@@ -22,8 +22,10 @@ conda create --name test-fix-idaes-999 python=3.10 --yes && conda activate test-
 ```sh
 cd /home/myuser/projects/watertap-stuff/watertap
 git checkout mybranch
-pip install -e ".[testing]"
+pip install --editable ".[testing]"
 ```
+
+**NOTE** `pip install --editable ".[testing]"` is similar to the usual "developer mode" command `pip install -r requirements-dev.txt`, but will only install WaterTAP and the dependencies strictly required to run its test suite, as opposed to the full set of developer dependencies (e.g. Sphinx, pylint, ...). The reason for this is that we want to minimize possible conflicts between WaterTAP and IDAES since they'll be installed in the same environment.
 
 ### Step 3: Uninstall WaterTAP's upstream dependencies
 
@@ -44,7 +46,7 @@ git checkout abc1234
 ### Step 5: Install IDAES in the environment
 
 ```sh
-pip install -e ".[prerelease]" && idaes get-extensions
+pip install --editable ".[prerelease]" && idaes get-extensions
 ```
 
 We can run `pip list` to confirm that that both WaterTAP and IDAES are installed from the expected locations (i.e. `/home/myuser/projects/watertap-stuff/watertap/` and `/home/myuser/projects/watertap-stuff/idaes-pse/` respectively)
@@ -63,7 +65,7 @@ pytest --pyargs watertap -k test_my_model.py
 ```sh
 cd ../idaes-pse
 git checkout def5678
-pip install -e ".[prerelease]" && idaes get-extensions
+pip install --editable ".[prerelease]" && idaes get-extensions
 ```
 
 **IMPORTANT** Even if IDAES was installed in editable mode, we should make sure to always run the `pip install` and `idaes get-extensions` commands after we check out a different commit of the IDAES repository. The reason for this is that the new commit might contain different versions for IDAES's own dependencies and/or solvers, which won't be updated simply by checking out the code.
