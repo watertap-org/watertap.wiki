@@ -1,3 +1,8 @@
+# For WaterTAP developers
+
+* [How to debug environment issues](https://github.com/watertap-org/watertap/wiki/howto-debug-environment)
+* [How to test WaterTAP with specific versions of its dependencies](https://github.com/watertap-org/watertap/wiki/howto-test-dependencies)
+
 # Software Engineering
 
 * [Cutting a Release](https://github.com/nawi-hub/proteuslib/wiki/Cutting-a-release)
