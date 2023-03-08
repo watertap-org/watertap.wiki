@@ -8,23 +8,24 @@ For this scenario, let's imagine that a recently merged PR in IDAES fixes a bug 
 - The partial hash for the commit in the IDAES repo that fixes the bug is `abc1234`
 - The partial hash for the commit in the IDAES repo that still has the bug is `def5678`
 - If the IDAES bug is present, the test file named `test_my_model.py` in the WaterTAP test suite will fail, and pass otherwise
-- The version of the WaterTAP repository we want to use for testing is `main`
+- The version (Git ref) of the WaterTAP repository we want to use for testing is `mybranch`
 - Our local clone of the WaterTAP repository is located at `/home/myuser/projects/watertap-stuff/watertap`
 
-## Step 1: Create a dedicated Conda environment
+### Step 1: Create a dedicated Conda environment
 
 ```sh
 conda create --name test-fix-idaes-999 python=3.10 --yes && conda activate test-fix-idaes-999
 ```
 
-## Step 2: Install WaterTAP in editable mode inside the `test-fix-idaes-999` environment
+### Step 2: Install WaterTAP in editable mode inside the `test-fix-idaes-999` environment
 
 ```sh
 cd /home/myuser/projects/watertap-stuff/watertap
+git checkout mybranch
 pip install -e ".[testing]"
 ```
 
-## Step 3: Uninstall WaterTAP's upstream dependencies
+### Step 3: Uninstall WaterTAP's upstream dependencies
 
 - This is to ensure that versions of the upstream dependencies (IDAES, Pyomo) that are compatible with the IDAES commits we want to test are installed, as opposed to the versions specified in the WaterTAP requirements
 
