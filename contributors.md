@@ -1,7 +1,10 @@
 # Generating list of contributors for a release
 
+First, generate a GitHub Personal Authentication Token (PAT) and set it to an environment variable named `GH_TOKEN`.
+
 ```sh
 pip install pygithub
+export GH_TOKEN=<your-token-here>
 python contributors.py watertap-org/watertap 2024-01-26 2024-03-27
 ```
 
