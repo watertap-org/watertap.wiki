@@ -15,5 +15,5 @@
 8. Run the following command to configure Jupyter to recognize the current WaterTAP environment: `python -m ipykernel install --user --name watertap-arizona`
 9. Run the following command to set a password for the Jupyter server: `jupyter server password`. The password doesn't need to be highly secure, since the Jupyter server run entirely on your local machine, cannot be accessed from the network, and will only be active for the duration of this tutorial
   TODO: decide if we want/need to keep this last bit with the security "disclaimer". Jupyter now makes it harder to run without a password so I've found that setting a password is pragmatically the simplest way to avoid headaches
-10. Start the Jupyter server from the `tutorials` directory: `cd tutorials && jupyter lab introduction.ipynb`
+10. Start the Jupyter server from the `tutorials` directory: `cd tutorials` followed by `jupyter lab introduction.ipynb`
   TODO: verify or replace the name of the notebook to open when starting
