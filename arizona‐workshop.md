@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-1. Install Miniconda for your system from this website (FIXME link). The installer will guide you through the options. If prompted, use the default options.
+1. Install Miniconda for your system from this website [(link)](https://docs.anaconda.com/free/miniconda/miniconda-install/). The installer will guide you through the options. If prompted, use the default options.
   TODO: add screenshot
 2. Open a terminal window using "Anaconda Prompt"
 3. Create the Conda environment that will be used for the tutorial: `conda create --yes --name watertap-arizona -c conda-forge python=3.10 git`
