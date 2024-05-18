@@ -110,7 +110,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-arizona` entry (which c
 ![Screenshot 2024-05-18 051639](https://github.com/watertap-org/watertap/assets/48035537/fba3a239-9049-41b3-8d02-48c4aa90fe7d)
 
 > [!IMPORTANT]
-> You might have to repeat this selection and/or ensure that the `waterta-arizona` kernel is being used when launching (opening) other notebooks.
+> You might have to repeat this selection and/or ensure that the `watertap-arizona` kernel is being used when launching (opening) other notebooks.
 
 ### 12. Testing the installation
 
