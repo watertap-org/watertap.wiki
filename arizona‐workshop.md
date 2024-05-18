@@ -26,6 +26,8 @@ At the terminal prompt, run the following command to create the Conda environmen
 conda create --yes --name watertap-arizona -c conda-forge python=3.10 git
 ```
 
+![Screenshot 2024-05-18 061030](https://github.com/watertap-org/watertap/assets/48035537/8ee44b47-9e7c-47ea-98e6-6b3e1aad656c)
+
 ### 4. Activating the Conda environment
 
 Run the following command to activate the newly created `watertap-arizona` environment:
@@ -34,7 +36,7 @@ Run the following command to activate the newly created `watertap-arizona` envir
 conda activate watertap-arizona
 ```
 
-The name of the active environment should be shown at the bottom right before the prompt:
+The name of the active environment should be shown at the bottom left before the prompt:
 
 ![Screenshot 2024-05-18 050551](https://github.com/watertap-org/watertap/assets/48035537/c041dba6-210a-45c8-bcf0-298bf5a3c7ac)
 
@@ -106,6 +108,9 @@ Depending on your system, a browser window should open up, showing a password pr
 In the "Select Kernel" pop-up menu, select the `watertap-arizona` entry (which corresponds to the registration command in Step 8).
 
 ![Screenshot 2024-05-18 051639](https://github.com/watertap-org/watertap/assets/48035537/fba3a239-9049-41b3-8d02-48c4aa90fe7d)
+
+> [!IMPORTANT]
+> You might have to repeat this selection and/or ensure that the `waterta-arizona` kernel is being used when launching (opening) other notebooks.
 
 ### 12. Testing the installation
 
