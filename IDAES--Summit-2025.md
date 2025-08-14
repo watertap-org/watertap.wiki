@@ -5,7 +5,7 @@ This landing page provides links to WaterTAP resources regarding flowsheet devel
 ## Documentation
 WaterTAP has extensive [documentation](https://watertap.readthedocs.io/en/latest/) that contains a Getting Started page describing how to install and use WaterTAP, how-to guides teaching users how to use specific tools, tutorials describing how to utilize certain capabilities of WaterTAP to achieve an end-goal or result, technical references describing the background and methodology behind WaterTAP models. 
 
-### BSM2 Documentation
+### Benchmark Simulation Model No. 2 (BSM2) Documentation
 * [Conventional BSM2](https://watertap.readthedocs.io/en/latest/technical_reference/flowsheets/BSM2.html)
 * [Extended BSM2](https://watertap.readthedocs.io/en/latest/technical_reference/flowsheets/extended_BSM2.html)
 
