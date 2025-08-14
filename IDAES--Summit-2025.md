@@ -12,7 +12,7 @@ WaterTAP has extensive [documentation](https://watertap.readthedocs.io/en/latest
 ## Tutorials
 WaterTAP tutorials are step-by-step guides on how to use WaterTAP's capabilities to achieve certain objectives, including creating custom models, setting up detailed flowsheets and analyses, or incorporating detailed chemistry.
 
-### BSM2 Tutorials
+### BSM2 Tutorial
 The [BSM2 tutorial](https://github.com/watertap-org/watertap/blob/main/tutorials/BSM2.ipynb) is broken up into two parts. In the first half, you will learn how to build, initialize, and simulate the BSM2 flowsheet. In the latter half, you will learn how to include cost optimization as well as conduct sensitivity analyses over specific parameters.
 
 ## Graphical User Interface
