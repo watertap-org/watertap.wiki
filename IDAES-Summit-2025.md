@@ -1,4 +1,4 @@
-# WaterTAP Resources
+# WaterTAP Resources for the IDAES+ Summit 2025
 
 This landing page provides links to WaterTAP resources regarding flowsheet development and analysis (particularly for the Extended Benchmark Simulation Model No.2), including detailed documentation, tutorials for constructing flowsheets, and a graphical user interface for simulating and visualizing flowsheet results.
 
