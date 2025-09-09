@@ -77,7 +77,7 @@ idaes get-extensions --verbose
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
 ```
-python -m ipykernel install --user --name watertap-arizona
+python -m ipykernel install --user --name watertap-workshop
 ```
 
 ### 9. Setting a password for Jupyter
@@ -105,12 +105,12 @@ Depending on your system, a browser window should open up, showing a password pr
 
 ### 11. Selecting the WaterTAP kernel to use to run the notebook
 
-In the "Select Kernel" pop-up menu, select the `watertap-arizona` entry (which corresponds to the registration command in Step 8).
+In the "Select Kernel" pop-up menu, select the `watertap-workshop` entry (which corresponds to the registration command in Step 8).
 
 ![Set Kernel](https://github.com/user-attachments/assets/5a350703-023c-4a59-a192-65cc236e8eea)
 
 > [!IMPORTANT]
-> You might have to repeat this selection and/or ensure that the `watertap-arizona` kernel is being used when launching (opening) other notebooks.
+> You might have to repeat this selection and/or ensure that the `watertap-workshop` kernel is being used when launching (opening) other notebooks.
 
 ### 12. Testing the installation
 
