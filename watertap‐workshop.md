@@ -23,7 +23,7 @@ Open a terminal window by searching for and running the "Anaconda Prompt (Minico
 At the terminal prompt, run the following command to create the Conda environment that will be used for the tutorial:
 
 ```sh
-conda create --yes --name watertap-arizona -c conda-forge python=3.10 git
+conda create --yes --name watertap-workshop -c conda-forge python=3.10 git
 ```
 
 ![Create Environment](https://github.com/user-attachments/assets/299d133e-ab42-4fd9-91f1-abd0f5d9df75)
@@ -33,7 +33,7 @@ conda create --yes --name watertap-arizona -c conda-forge python=3.10 git
 Run the following command to activate the newly created `watertap-workshop` environment:
 
 ```
-conda activate watertap-arizona
+conda activate watertap-workshop
 ```
 
 The name of the active environment should be shown at the bottom left before the prompt:
