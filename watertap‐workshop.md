@@ -30,7 +30,7 @@ conda create --yes --name watertap-arizona -c conda-forge python=3.10 git
 
 ### 4. Activating the Conda environment
 
-Run the following command to activate the newly created `watertap-arizona` environment:
+Run the following command to activate the newly created `watertap-workshop` environment:
 
 ```
 conda activate watertap-arizona
