@@ -99,7 +99,7 @@ Run the following command to start the Jupyter server from the current directory
 jupyter lab tutorials\introduction.ipynb
 ```
 
-<img width="1461" height="690" alt="image" src="https://github.com/user-attachments/assets/2b4a7300-c9f9-492c-afa5-2a552c68af07" />
+![Set Password and Launch](https://github.com/user-attachments/assets/84527ad3-e237-4f21-bc23-46338e07c073)
 
 Depending on your system, a browser window should open up, showing a password prompt. Enter the password chosen in the previous step. After confirming, the Jupyter Lab interface should be shown.
 
