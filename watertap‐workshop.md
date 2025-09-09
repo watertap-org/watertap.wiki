@@ -6,11 +6,11 @@
 
 Download Miniforge for your system from this [(website)](https://conda-forge.org/download/). The "latest" version is recommended.
 
-<img width="1636" height="890" alt="Miniforge Download" src="https://github.com/user-attachments/assets/1f3e2dd2-137f-42ee-8be4-ada8fbddd3ac" />
+![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
 Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
   
-<img width="632" height="755" alt="Miniforge Install" src="https://github.com/user-attachments/assets/7150509a-7f2c-4305-a785-09fa86216107" />
+![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
 ### 2. Opening a terminal window
 
@@ -26,7 +26,7 @@ At the terminal prompt, run the following command to create the Conda environmen
 conda create --yes --name watertap-arizona -c conda-forge python=3.10 git
 ```
 
-<img width="1406" height="33" alt="Create Environment" src="https://github.com/user-attachments/assets/fe59fad2-2a65-4599-b55e-84ebd3912c8d" />
+![Create Environment](https://github.com/user-attachments/assets/299d133e-ab42-4fd9-91f1-abd0f5d9df75)
 
 ### 4. Activating the Conda environment
 
@@ -52,7 +52,7 @@ git clone https://github.com/watertap-org/watertap
 cd watertap
 ```
 
-<img width="1333" height="230" alt="Clone Repo" src="https://github.com/user-attachments/assets/f7790552-fa7a-4b26-b06d-1b86d69c17bc" />
+![Clone Repo](https://github.com/user-attachments/assets/d59152dd-a243-4d1e-ab4b-611e8482e292)
 
 ### 6. Installing the WaterTAP Python package and dependencies
 
@@ -70,7 +70,7 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions --verbose
 ```
 
-<img width="1453" height="692" alt="IDAES Solvers" src="https://github.com/user-attachments/assets/2b8130bf-3417-4a61-859d-4e856a473940" />
+![IDAES Solvers](https://github.com/user-attachments/assets/73a2d53b-ef23-43f1-9115-892e900b583b)
 
 ### 8. Registering the WaterTAP Conda environment with Jupyter
 
@@ -107,7 +107,7 @@ Depending on your system, a browser window should open up, showing a password pr
 
 In the "Select Kernel" pop-up menu, select the `watertap-arizona` entry (which corresponds to the registration command in Step 8).
 
-<img width="1910" height="902" alt="image" src="https://github.com/user-attachments/assets/1f78a14e-2c61-46d8-83ea-d642be69387b" />
+![Set Kernel](https://github.com/user-attachments/assets/5a350703-023c-4a59-a192-65cc236e8eea)
 
 > [!IMPORTANT]
 > You might have to repeat this selection and/or ensure that the `watertap-arizona` kernel is being used when launching (opening) other notebooks.
@@ -116,7 +116,7 @@ In the "Select Kernel" pop-up menu, select the `watertap-arizona` entry (which c
 
 As a way to quickly test if the installation process above was successful, you can run the `introduction.ipynb` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
 
-<img width="1043" height="558" alt="Restart and Run" src="https://github.com/user-attachments/assets/64a2734b-946c-461d-bd2f-f38bade50dae" />
+![Restart and Run](https://github.com/user-attachments/assets/a8c2b24d-cff8-4711-b870-2ddb72a1c169)
 
 - The notebook should take a few minutes to finish running
 - While running, the kernel indicator near the top-right corner will become "busy" (solid gray circle); when finished, it will switch back to the "idle" state (white with gray border)
