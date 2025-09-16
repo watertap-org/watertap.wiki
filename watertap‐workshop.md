@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-### 1. Installing Miniconda
+### 1. Installing Miniforge
 
 Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
