@@ -122,4 +122,4 @@ As a way to quickly test if the installation process above was successful, you c
 - While running, the kernel indicator near the top-right corner will become "busy" (solid gray circle); when finished, it will switch back to the "idle" state (white with gray border)
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
-- To "reset" the notebook to the initial empty state, select `Kernel > Restart Kernel and Clear All Cells` from the menu bar
+- To "reset" the notebook to the initial empty state and run it again, select `Kernel > Restart Kernel and Run All Cells` from the menu bar
