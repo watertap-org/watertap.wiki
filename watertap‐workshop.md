@@ -2,10 +2,7 @@
 
 ## Getting Started
 
-### 1. Create a personal GitHub account
-While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub documentation page](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) for more information on GitHub accounts or other features.
-
-### 2. Install Miniforge
+### 1. Install Miniforge
 
 Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
