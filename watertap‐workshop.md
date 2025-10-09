@@ -2,7 +2,10 @@
 
 ## Getting Started
 
-### 1. Installing Miniforge
+### 1. Create a personal GitHub account
+While a GitHub account is not necessary to download or use WaterTAP, it is necessary to interact with issues, pull requests, and discussion boards. Visit the [GitHub documentation page](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) for more information on GitHub accounts or other features.
+
+### 2. Install Miniforge
 
 Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
@@ -16,7 +19,8 @@ Run the downloaded installer to start the guided installation process. When prom
 
 Open a terminal window by searching for and running the "Anaconda Prompt (Miniconda3)" program.
 
-![Screenshot 2024-05-18 045849](https://github.com/watertap-org/watertap/assets/48035537/e7a6e49a-11ac-4045-8661-bb41b770b2d4)
+![Miniforge Prompt](https://github.com/user-attachments/assets/c07302b0-2202-4b10-a6ce-bba69fb53edc)
+
 
 ### 3. Create the Conda environment
 
